@@ -1,0 +1,609 @@
+{
+    "app": {
+        "sdk": {
+            "commit": "a36027299986af441deb58cd730f432fcad58871",
+            "version": "3.1.1"
+        }
+    },
+    "serverid": 30690,
+    "testmethod": "wss,xhrs,xhrs",
+    "source": "st4-js",
+    "configs": {
+        "remoteDebugging": false,
+        "maxDisplayServers": 20,
+        "requestWebLocation": true,
+        "shortTests": false,
+        "automaticStageProgression": false,
+        "eventSkipInterval": 2,
+        "latency": {
+            "maxServers": 10
+        },
+        "jsEngine": {
+            "saveContentType": "application/json",
+            "saveType": "st4-js"
+        },
+        "stagesList": [
+            "latency",
+            "download",
+            "upload",
+            "save"
+        ],
+        "loadedLatency": {
+            "enabled": true
+        },
+        "swf": {
+            "engine": "/engine.swf",
+            "express": "/expressInstall.swf"
+        },
+        "provider": {
+            "countryCode": "GB",
+            "ipAddress": "178.255.93.241",
+            "ispName": "CFL",
+            "providerName": "CFL",
+            "ispId": 99489,
+            "providerHash": "1eccc7e771e2ed4feeff8021fd94585ffcf8c3d5ba1470f079913b73"
+        },
+        "vpnDetected": false,
+        "logErrorsToServer": false,
+        "connections": {
+            "isVpn": false,
+            "selectionMethod": "auto",
+            "mode": "multi"
+        },
+        "serverList": [
+            {
+                "url": "http://speedtest.thn.lon.network.as201838.net:8080/speedtest/upload.php",
+                "lat": "51.5171",
+                "lon": "-0.1062",
+                "distance": 2,
+                "name": "London",
+                "country": "United Kingdom",
+                "cc": "GB",
+                "sponsor": "Community Fibre Limited",
+                "id": 30690,
+                "preferred": 0,
+                "isp_id": "99489",
+                "httpsFunctional": 1,
+                "host": "speedtest.thn.lon.network.as201838.net.prod.hosts.ooklaserver.net:8080",
+                "force_ping_select": 1,
+                "hostname": "speedtest.thn.lon.network.as201838.net.prod.hosts.ooklaserver.net",
+                "port": 8080
+            },
+            {
+                "url": "http://speedtest.cadence.net.uk:8080/speedtest/upload.php",
+                "lat": "51.5072",
+                "lon": "-0.1276",
+                "distance": 1,
+                "name": "London",
+                "country": "United Kingdom",
+                "cc": "GB",
+                "sponsor": "Voneus Limited",
+                "id": 38867,
+                "preferred": 0,
+                "isp_id": "104896",
+                "httpsFunctional": 1,
+                "host": "speedtest.cadence.net.uk.prod.hosts.ooklaserver.net:8080",
+                "hostname": "speedtest.cadence.net.uk.prod.hosts.ooklaserver.net",
+                "port": 8080
+            },
+            {
+                "url": "http://speedtest.aquiss.net:8080/speedtest/upload.php",
+                "lat": "51.5072",
+                "lon": "-0.1276",
+                "distance": 1,
+                "name": "London",
+                "country": "United Kingdom",
+                "cc": "GB",
+                "sponsor": "Aquiss",
+                "id": 71838,
+                "preferred": 0,
+                "isp_id": "290047",
+                "httpsFunctional": 1,
+                "host": "speedtest.aquiss.net:8080",
+                "hostname": "speedtest.aquiss.net",
+                "port": 8080
+            },
+            {
+                "url": "http://speedtest.absolutevalidation.com:8080/speedtest/upload.php",
+                "lat": "51.5072",
+                "lon": "-0.1276",
+                "distance": 1,
+                "name": "London",
+                "country": "United Kingdom",
+                "cc": "GB",
+                "sponsor": "Absolute Validation Ltd",
+                "id": 63503,
+                "preferred": 0,
+                "isp_id": "87894",
+                "httpsFunctional": 1,
+                "host": "speedtest.absolutevalidation.com.prod.hosts.ooklaserver.net:8080",
+                "hostname": "speedtest.absolutevalidation.com.prod.hosts.ooklaserver.net",
+                "port": 8080
+            },
+            {
+                "url": "http://speedtest.lhr1.uk.as61049.net:8080/speedtest/upload.php",
+                "lat": "51.5072",
+                "lon": "-0.1276",
+                "distance": 1,
+                "name": "London",
+                "country": "United Kingdom",
+                "cc": "GB",
+                "sponsor": "Exascale",
+                "id": 75083,
+                "preferred": 0,
+                "isp_id": "85977",
+                "httpsFunctional": 1,
+                "host": "speedtest.lhr1.uk.as61049.net.prod.hosts.ooklaserver.net:8080",
+                "hostname": "speedtest.lhr1.uk.as61049.net.prod.hosts.ooklaserver.net",
+                "port": 8080
+            },
+            {
+                "url": "http://speedlon.hyperoptic.com:8080/speedtest/upload.php",
+                "lat": "51.5074",
+                "lon": "-0.1278",
+                "distance": 1,
+                "name": "London",
+                "country": "United Kingdom",
+                "cc": "GB",
+                "sponsor": "Hyperoptic Limited",
+                "id": 14679,
+                "preferred": 0,
+                "isp_id": "114162",
+                "httpsFunctional": 1,
+                "host": "speedlon.hyperoptic.com:8080",
+                "hostname": "speedlon.hyperoptic.com",
+                "port": 8080
+            },
+            {
+                "url": "http://speedtest.brsk.co.uk:8080/speedtest/upload.php",
+                "lat": "51.5171",
+                "lon": "-0.1062",
+                "distance": 2,
+                "name": "London",
+                "country": "United Kingdom",
+                "cc": "GB",
+                "sponsor": "BRSK",
+                "id": 44898,
+                "preferred": 0,
+                "isp_id": "258847",
+                "httpsFunctional": 1,
+                "host": "speedtest.brsk.co.uk:8080",
+                "hostname": "speedtest.brsk.co.uk",
+                "port": 8080
+            },
+            {
+                "url": "http://speedtest-1.london.network.as212655.net:8080/speedtest/upload.php",
+                "lat": "51.5171",
+                "lon": "-0.1062",
+                "distance": 2,
+                "name": "London",
+                "country": "United Kingdom",
+                "cc": "GB",
+                "sponsor": "YouFibre",
+                "id": 55137,
+                "preferred": 0,
+                "isp_id": "214812",
+                "httpsFunctional": 1,
+                "host": "speedtest-1.london.network.as212655.net:8080",
+                "hostname": "speedtest-1.london.network.as212655.net",
+                "port": 8080
+            },
+            {
+                "url": "http://speedtest.toob.co.uk:8080/speedtest/upload.php",
+                "lat": "51.5171",
+                "lon": "-0.1062",
+                "distance": 2,
+                "name": "London",
+                "country": "United Kingdom",
+                "cc": "GB",
+                "sponsor": "toob Ltd",
+                "id": 26922,
+                "preferred": 0,
+                "isp_id": "181519",
+                "httpsFunctional": 1,
+                "host": "speedtest.toob.co.uk:8080",
+                "hostname": "speedtest.toob.co.uk",
+                "port": 8080
+            },
+            {
+                "url": "http://lon.host.speedtest.net:8080/speedtest/upload.php",
+                "lat": "51.5171",
+                "lon": "-0.1062",
+                "distance": 2,
+                "name": "London",
+                "country": "United Kingdom",
+                "cc": "GB",
+                "sponsor": "Structured Communications",
+                "id": 11445,
+                "preferred": 0,
+                "isp_id": "71424",
+                "httpsFunctional": 1,
+                "host": "lon.host.speedtest.net.prod.hosts.ooklaserver.net:8080",
+                "hostname": "lon.host.speedtest.net.prod.hosts.ooklaserver.net",
+                "port": 8080
+            }
+        ],
+        "experiments": {},
+        "preferredServer": 30690,
+        "latencyProtocol": "ws",
+        "downloadProtocol": "xhr",
+        "uploadProtocol": "xhr",
+        "host": "speedtest.thn.lon.network.as201838.net.prod.hosts.ooklaserver.net",
+        "port": 8080,
+        "serverVersion": "2.11.0",
+        "serverBuild": "2023-11-29.2207.3251a05"
+    },
+    "location": {
+        "latitude": 51.531509,
+        "longitude": 0.043303
+    },
+    "ispName": "CFL",
+    "ping": 0.7,
+    "pings": [
+        2.9,
+        2,
+        1.8,
+        1.2,
+        1,
+        0.9,
+        1.1,
+        1.6,
+        0.7,
+        0.8
+    ],
+    "jitter": 0.411,
+    "latency": {
+        "connectionProtocol": "wss",
+        "tcp": {
+            "jitter": 0.411,
+            "rtt": {
+                "iqm": 1.25,
+                "mean": 1.4000000000000001,
+                "median": 1.4,
+                "min": 0.7,
+                "max": 2.9
+            },
+            "count": 10,
+            "samples": [
+                2.9,
+                2,
+                1.8,
+                1.2,
+                1,
+                0.9,
+                1.1,
+                1.6,
+                0.7,
+                0.8
+            ]
+        }
+    },
+    "guid": "4dc86ebd-4e2e-4865-83fc-7e18c95c8393",
+    "serverSelectionGuid": "332fff50-053c-4806-8b17-163d3fde0e17",
+    "serverSelectionMethod": "manual",
+    "uploadMeasurementMethod": "remote",
+    "upload": 4465916,
+    "uploadSpeeds": {
+        "local": {
+            "combined": 557822441,
+            "average": 553288494.2577627,
+            "mst_66_20": 557361684.2051282,
+            "mst_66_30": 557822441.2,
+            "mst_75_30": 556972125,
+            "superspeed": 559749210.1333333
+        },
+        "remote": {
+            "combined": 558239539,
+            "average": 555275762.6689752,
+            "mst_66_20": 558092347.0769231,
+            "mst_66_30": 558239539.2,
+            "mst_75_30": 557405230.5454545,
+            "superspeed": 561944766.1988652
+        }
+    },
+    "download": 3403420,
+    "downloadSpeeds": {
+        "local": {
+            "combined": 425427511,
+            "average": 411924047.97080034,
+            "mst_66_20": 424975341.1111111,
+            "mst_66_30": 425427511.05263156,
+            "mst_75_30": 419788468.0952381,
+            "superspeed": 430463897.6
+        }
+    },
+    "downloadLatency": {
+        "tcp": {
+            "jitter": 4.984,
+            "rtt": {
+                "iqm": 1.209,
+                "mean": 3.615,
+                "median": 1.2,
+                "min": 0.5,
+                "max": 215.7
+            },
+            "count": 4052,
+            "elapsed": 15149.1,
+            "timestamp": 6261.199999999255
+        }
+    },
+    "uploadLatency": {
+        "tcp": {
+            "jitter": 2.235,
+            "rtt": {
+                "iqm": 12.522,
+                "mean": 11.755,
+                "median": 12.7,
+                "min": 0.6,
+                "max": 27.8
+            },
+            "count": 1256,
+            "elapsed": 15041.1,
+            "timestamp": 22614.300000000745
+        }
+    },
+    "servers": {
+        "download": [
+            {
+                "id": 30690,
+                "hostname": "speedtest.thn.lon.network.as201838.net.prod.hosts.ooklaserver.net:8080",
+                "port": 8080,
+                "serverVersion": "2.11.0",
+                "serverBuild": "2023-11-29.2207.3251a05",
+                "bytes": 6162013026,
+                "sponsor": "Community Fibre Limited",
+                "name": "London",
+                "latitude": "51.5171",
+                "longitude": "-0.1062"
+            }
+        ],
+        "upload": [
+            {
+                "id": 30690,
+                "hostname": "speedtest.thn.lon.network.as201838.net.prod.hosts.ooklaserver.net:8080",
+                "port": 8080,
+                "serverVersion": "2.11.0",
+                "serverBuild": "2023-11-29.2207.3251a05",
+                "bytes": 8338576128,
+                "sponsor": "Community Fibre Limited",
+                "name": "London",
+                "latitude": "51.5171",
+                "longitude": "-0.1062"
+            }
+        ]
+    },
+    "connections": {
+        "download": [
+            {
+                "id": 12,
+                "protocol": "xhr",
+                "isSecure": true,
+                "serverId": 30690,
+                "hostname": "speedtest.thn.lon.network.as201838.net.prod.hosts.ooklaserver.net",
+                "port": 8080,
+                "handlerType": "download",
+                "bytes": 956002639,
+                "openedAt": -46.30000000074506,
+                "readyAt": -5.699999999254942,
+                "closedAt": 15000.5,
+                "closedReason": "stopped"
+            },
+            {
+                "id": 13,
+                "protocol": "xhr",
+                "isSecure": true,
+                "serverId": 30690,
+                "hostname": "speedtest.thn.lon.network.as201838.net.prod.hosts.ooklaserver.net",
+                "port": 8080,
+                "handlerType": "download",
+                "bytes": 1142896910,
+                "openedAt": -45.69999999925494,
+                "readyAt": -6.800000000745058,
+                "closedAt": 15022,
+                "closedReason": "stopped"
+            },
+            {
+                "id": 14,
+                "protocol": "xhr",
+                "isSecure": true,
+                "serverId": 30690,
+                "hostname": "speedtest.thn.lon.network.as201838.net.prod.hosts.ooklaserver.net",
+                "port": 8080,
+                "handlerType": "download",
+                "bytes": 993196766,
+                "openedAt": -45,
+                "readyAt": -0.8999999985098839,
+                "closedAt": 15045.10000000149,
+                "closedReason": "stopped"
+            },
+            {
+                "id": 15,
+                "protocol": "xhr",
+                "isSecure": true,
+                "serverId": 30690,
+                "hostname": "speedtest.thn.lon.network.as201838.net.prod.hosts.ooklaserver.net",
+                "port": 8080,
+                "handlerType": "download",
+                "bytes": 1004735467,
+                "openedAt": -44.69999999925494,
+                "readyAt": -0.09999999776482582,
+                "closedAt": 15046.60000000149,
+                "closedReason": "stopped"
+            },
+            {
+                "id": 17,
+                "protocol": "xhr",
+                "isSecure": true,
+                "serverId": 30690,
+                "hostname": "speedtest.thn.lon.network.as201838.net.prod.hosts.ooklaserver.net",
+                "port": 8080,
+                "handlerType": "download",
+                "bytes": 1141550758,
+                "openedAt": 446.9000000022352,
+                "readyAt": 461,
+                "closedAt": 15080.199999999255,
+                "closedReason": "stopped"
+            },
+            {
+                "id": 18,
+                "protocol": "xhr",
+                "isSecure": true,
+                "serverId": 30690,
+                "hostname": "speedtest.thn.lon.network.as201838.net.prod.hosts.ooklaserver.net",
+                "port": 8080,
+                "handlerType": "download",
+                "bytes": 923630486,
+                "openedAt": 447.1000000014901,
+                "readyAt": 462.1000000014901,
+                "closedAt": 15107.199999999255,
+                "closedReason": "stopped"
+            }
+        ],
+        "isVpn": false,
+        "selectionMethod": "auto",
+        "mode": "multi"
+    },
+    "hash": "d9a4433c703072f2e4be3b8be4b9e6db",
+    "clientip": "178.255.93.241",
+    "serverSelection": {
+        "closestPingDetails": [
+            {
+                "externalIp": "178.255.93.241",
+                "server": 30690,
+                "jitter": 0.2,
+                "latency": 0.9,
+                "success": true,
+                "pings": [
+                    1.1,
+                    0.9,
+                    0.9,
+                    1.2,
+                    0.9
+                ],
+                "version": {
+                    "major": 2,
+                    "minor": 11,
+                    "patch": 0,
+                    "build": "2023-11-29.2207.3251a05"
+                }
+            },
+            {
+                "server": 38867,
+                "success": false,
+                "version": {
+                    "major": 2,
+                    "minor": 11,
+                    "patch": 1,
+                    "build": "2024-02-13.1456.91c4f93"
+                },
+                "error": {
+                    "message": "Error: failed latency test"
+                }
+            },
+            {
+                "server": 71838,
+                "success": false,
+                "version": {
+                    "major": 2,
+                    "minor": 11,
+                    "patch": 0,
+                    "build": "2023-11-29.2207.3251a05"
+                },
+                "error": {
+                    "message": "Error: failed latency test"
+                }
+            },
+            {
+                "server": 63503,
+                "success": false,
+                "version": {
+                    "major": 2,
+                    "minor": 11,
+                    "patch": 1,
+                    "build": "2024-02-13.1456.91c4f93"
+                },
+                "error": {
+                    "message": "Error: failed latency test"
+                }
+            },
+            {
+                "server": 75083,
+                "success": false,
+                "version": {
+                    "major": 2,
+                    "minor": 11,
+                    "patch": 5,
+                    "build": "2026-06-04.1737.7d0993d"
+                },
+                "error": {
+                    "message": "Error: failed latency test"
+                }
+            },
+            {
+                "server": 14679,
+                "success": false,
+                "version": {
+                    "major": 2,
+                    "minor": 11,
+                    "patch": 1,
+                    "build": "2024-02-13.1456.91c4f93"
+                },
+                "error": {
+                    "message": "Error: failed latency test"
+                }
+            },
+            {
+                "server": 44898,
+                "success": false,
+                "version": {
+                    "major": 2,
+                    "minor": 11,
+                    "patch": 0,
+                    "build": "2023-11-29.2207.3251a05"
+                },
+                "error": {
+                    "message": "Error: failed latency test"
+                }
+            },
+            {
+                "server": 55137,
+                "success": false,
+                "version": {
+                    "major": 2,
+                    "minor": 11,
+                    "patch": 1,
+                    "build": "2024-02-13.1456.91c4f93"
+                },
+                "error": {
+                    "message": "Error: failed latency test"
+                }
+            },
+            {
+                "server": 26922,
+                "success": false,
+                "version": {
+                    "major": 2,
+                    "minor": 11,
+                    "patch": 0,
+                    "build": "2023-11-29.2207.3251a05"
+                },
+                "error": {
+                    "message": "Error: failed latency test"
+                }
+            },
+            {
+                "server": 11445,
+                "success": false,
+                "version": {
+                    "major": 2,
+                    "minor": 11,
+                    "patch": 5,
+                    "build": "2026-06-04.1737.7d0993d"
+                },
+                "error": {
+                    "message": "Error: failed latency test"
+                }
+            }
+        ]
+    }
+}

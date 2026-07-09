@@ -1,0 +1,13 @@
+{
+    "serverid": 30690,
+    "location": {
+        "latitude": 51.531629186491436,
+        "longitude": 0.04485907914954402
+    },
+    "ispName": "CFL",
+    "ping": 0.8,
+    "upload": 4118217,
+    "download": 3778803,
+    "hash": "2b80a64d2dcc4b6fa1d2035c0de15198",
+    "clientip": "178.255.93.241"
+}
