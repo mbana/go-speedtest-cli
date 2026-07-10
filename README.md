@@ -13,11 +13,22 @@ There are two ways of using this:
 1. Supplying your `username` and `password` that you use to login to <https://www.speedtest.net>, via the `--username` and `--password` flags which in turn sets the request's Authorization header to use HTTP Basic Authentication with the provided username and password.
 2. Supplying the `stnetsid` cookie value after you have logged into <https://www.speedtest.net>, via the `--cookies` flag.
 
-## Run
+## Build and Run
+
+### Build
+
+```sh
+git clone https://github.com/mbana/go-speedtest-cli.git
+cd go-speedtest-cli
+COOKIE_VALUE='a1aaaaaaaaaa11aaaaaaa1a1aa'
+go run . --cookies "stnetsid=${COOKIE_VALUE}"
+```
 
 ### HTTP Basic Authentication
 
 ```sh
+git clone https://github.com/mbana/go-speedtest-cli.git
+cd go-speedtest-cli
 USERNAME='your_username_from_speedtest.net'
 PASSWORD='your_password_from_speedtest.net'
 go run . --username "${USERNAME}" --password "${PASSWORD}"
@@ -26,16 +37,19 @@ go run . --username "${USERNAME}" --password "${PASSWORD}"
 ### Cookies
 
 ```sh
+git clone https://github.com/mbana/go-speedtest-cli.git
+cd go-speedtest-cli
 COOKIE_VALUE='a1aaaaaaaaaa11aaaaaaa1a1aa'
 go run . --cookies "stnetsid=${COOKIE_VALUE}"
 ```
 
-## Docker
+## Docker/Podman
+
+Use one of `podman`/`docker` like below:
 
 ```sh
-$ USERNAME='your_username_from_speedtest.net'
-$ PASSWORD='your_password_from_speedtest.net'
-$ docker run --rm -it 'ghcr.io/mbana/go-speedtest-cli' --username "${USERNAME}" --password "${PASSWORD}"
+$ COOKIE_VALUE='a1aaaaaaaaaa11aaaaaaa1a1aa'
+$ docker run --rm -it 'ghcr.io/mbana/go-speedtest-cli' --cookies "stnetsid=${COOKIE_VALUE}"
 "https://ipinfo.io/json" -> {
     "ip": "178.255.93.241",
     "hostname": "e6-1qr.bana.io",

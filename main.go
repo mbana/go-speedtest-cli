@@ -22,8 +22,9 @@ import (
 )
 
 const (
-	URLIPInfo       = `https://ipinfo.io/json`
-	URLUploadResult = `https://www.speedtest.net/api/results.php`
+	URLIPInfo        = `https://ipinfo.io/json`
+	URLUploadResult  = `https://www.speedtest.net/api/results.php`
+	URLResultsPrefix = `https://www.speedtest.net/api/result/c` // Example: 'https://www.speedtest.net/api/result/c/9a35d671-7781-4664-8686-bf82bbf1273d'
 )
 
 var (
